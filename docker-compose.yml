@@ -1,0 +1,27 @@
+# Base MySQL de développement pour l'API SocialMetrics.
+# La base `socialmetrics` et la table `tweets` sont créées automatiquement
+# au premier démarrage grâce au montage de db/schema.sql dans
+# /docker-entrypoint-initdb.d.
+services:
+  db:
+    image: mysql:8.0
+    container_name: socialmetrics-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: socialmetrics
+      MYSQL_USER: sentiment
+      MYSQL_PASSWORD: sentiment123
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+volumes:
+  mysql_data:
