@@ -1,0 +1,535 @@
+text,positive,negative
+"Restaurant découvert hier soir, cadre magnifique et service impeccable, je recommande à 100 % !",1,0
+"Franchement le meilleur burger de la ville, on s'est régalés 😍",1,0
+"Petit resto de quartier au top, patron adorable et prix corrects, on reviendra c'est sûr",1,0
+"La pizza était délicieuse et servie super vite, rien à redire 👌",1,0
+"Brunch excellent ce matin, produits frais et équipe souriante, gros coup de coeur",1,0
+"Testé le nouveau japonais du centre, une tuerie, sushis ultra frais 🍣",1,0
+"Merci au chef pour ce menu incroyable, on a passé une soirée parfaite",1,0
+"Cantine du midi validée, plat du jour généreux et pas cher, top rapport qualité prix",1,0
+"Le dessert était une pure merveille, je n'ai jamais mangé un tiramisu aussi bon",1,0
+"Accueil chaleureux, plats copieux, adresse à retenir absolument",1,0
+"Nouveau téléphone reçu ce matin, la qualité photo est bluffante, très satisfait de mon achat",1,0
+"Ce casque audio est juste incroyable, le son est d'une pureté rare 🎧",1,0
+"Six mois d'utilisation et toujours aucun problème, produit fiable et solide, je valide",1,0
+"L'ordinateur portable dépasse mes attentes, rapide, silencieux, autonomie excellente",1,0
+"La montre connectée est géniale, l'application est claire et super pratique",1,0
+"Rapport qualité prix imbattable pour cet aspirateur, ma maison n'a jamais été aussi propre",1,0
+"Franchement bluffé par la qualité de l'écran, les couleurs sont magnifiques",1,0
+"Le clavier mécanique est parfait, frappe agréable et finitions premium ⌨️",1,0
+"Mise à jour installée, le téléphone est encore plus fluide qu'avant, du beau travail",1,0
+"Cette liseuse a changé ma vie, légère, pratique, batterie qui dure des semaines",1,0
+"Enceinte bluetooth au top, le son remplit tout le salon, achat validé",1,0
+"Pas déçu du tout par cette tablette, elle est rapide et l'écran est superbe",1,0
+"Passé chez ce nouvel opérateur, la fibre est ultra rapide et le prix est top 🚀",1,0
+"Service client de l'opérateur très réactif, problème réglé en dix minutes, merci !",1,0
+"La 5G marche nickel même à la campagne, agréablement surpris",1,0
+"Installation de la fibre faite ce matin, technicien ponctuel et très pro, parfait",1,0
+"Débit doublé et facture réduite, le changement d'opérateur valait vraiment le coup",1,0
+"Réseau impeccable pendant tout le festival, chapeau l'opérateur 📶",1,0
+"Le conseiller a été adorable et a trouvé une solution direct, service au top",1,0
+"Box remplacée gratuitement en 48h, efficace et sans prise de tête, bravo",1,0
+"Train parti à l'heure et arrivé en avance, wifi nickel tout le trajet, merci la SNCF 👏",1,0
+"Le nouveau tram est spacieux et silencieux, trajet super agréable ce matin",1,0
+"Contrôleur adorable qui a aidé une dame avec sa poussette, ça fait plaisir à voir",1,0
+"Vol parfait, décollage à l'heure, équipage aux petits soins ✈️",1,0
+"L'appli de covoiturage a super bien marché, conducteur sympa et ponctuel, je recommande",1,0
+"Métro toutes les deux minutes ce matin, la ligne est enfin fiable, quel bonheur",1,0
+"Bus flambant neufs sur la ligne 12, propres et climatisés, très bonne surprise",1,0
+"Voyage impeccable, sièges confortables et personnel souriant, rien à redire",1,0
+"Cette série est un chef d'oeuvre, j'ai enchaîné les huit épisodes d'un coup 🍿",1,0
+"Le film était magnifique, la photographie est sublime et la fin m'a bouleversé",1,0
+"La saison 2 est encore meilleure que la première, écriture brillante",1,0
+"Documentaire passionnant, images superbes, je le conseille à tout le monde",1,0
+"Quel plaisir de retrouver ce réalisateur, mise en scène géniale du début à la fin",1,0
+"L'acteur principal est incroyable, il mérite tous les prix 🏆",1,0
+"Le dessin animé a enchanté les enfants comme les parents, une vraie réussite",1,0
+"Bande son exceptionnelle, je l'écoute en boucle depuis la séance",1,0
+"Excellente surprise ce film français, drôle et touchant à la fois",1,0
+"La plateforme a ajouté plein de classiques, catalogue vraiment au top ce mois-ci",1,0
+"Match exceptionnel hier soir, quelle remontada, fier de cette équipe ⚽",1,0
+"Victoire méritée, le gardien a sorti un match monumental 🔥",1,0
+"Nouveau stade magnifique, ambiance incroyable, on a passé une soirée de folie",1,0
+"Le petit nouveau a marqué un doublé pour son premier match, quel talent !",1,0
+"Superbe course, record personnel battu, tous ces mois d'entraînement récompensés 🏃",1,0
+"Le coach a fait les bons choix, tactique parfaite, bravo au staff",1,0
+"Quelle finale, du suspense jusqu'à la dernière seconde, le sport dans ce qu'il a de plus beau",1,0
+"Séance de sport géniale ce matin, coach motivant et super ambiance",1,0
+"Ce jeu est une pépite, direction artistique sublime et gameplay aux petits oignons 🎮",1,0
+"50 heures de jeu et je découvre encore des secrets, contenu hallucinant",1,0
+"La mise à jour corrige tout, le jeu tourne enfin parfaitement, merci les devs",1,0
+"L'histoire m'a retourné, une des meilleures fins que j'ai vues dans un jeu",1,0
+"Le mode coop est génial, on a passé la nuit dessus avec les potes",1,0
+"Optimisation parfaite dès la sortie, ça change, félicitations au studio",1,0
+"Cette extension vaut largement son prix, des heures de contenu de qualité",1,0
+"Manette en main c'est un régal, les sensations sont incroyables",1,0
+"Concert de folie hier soir, le groupe a mis le feu pendant deux heures 🎸",1,0
+"Le nouvel album est une merveille, chaque morceau est plus beau que le précédent",1,0
+"Quelle voix incroyable, j'en ai eu des frissons pendant tout le show",1,0
+"Festival parfaitement organisé, programmation de rêve, vivement l'année prochaine",1,0
+"Son impeccable, lumières sublimes, la meilleure scénographie que j'ai vue",1,0
+"Ce single tourne en boucle chez moi, mélodie parfaite 🎵",1,0
+"L'artiste est resté une heure après le concert pour les fans, énorme respect",1,0
+"La première partie était une super découverte, talent brut",1,0
+"Colis livré en 24h alors que j'attendais rien avant vendredi, service parfait 📦",1,0
+"Emballage soigné, produit conforme, vendeur sérieux, cinq étoiles",1,0
+"Le livreur a appelé avant de passer et a monté le colis, super service",1,0
+"Remboursement effectué en deux jours sans discuter, SAV exemplaire",1,0
+"Commande passée dimanche soir, reçue mardi matin, impressionnant",1,0
+"Le site est clair, la commande a pris deux minutes, expérience nickel",1,0
+"Taille parfaite, tissu de qualité, photos fidèles, je recommande cette boutique",1,0
+"Petit mot personnalisé et échantillons offerts dans le colis, adorable attention",1,0
+"Retour gratuit et échange reçu en trois jours, très bonne expérience d'achat",1,0
+"Prix cassé pendant les soldes et livraison offerte, affaire du siècle",1,0
+"La conseillère de la banque a été parfaite, dossier bouclé en une semaine, merci !",1,0
+"L'appli de la banque est super bien faite, virement fait en trois secondes",1,0
+"Hotline efficace, à peine deux minutes d'attente et problème résolu, bravo",1,0
+"Mon assurance a remboursé en 48h sans paperasse, je suis bluffé",1,0
+"Nouvelle appli de sport géniale, interface claire et programmes motivants 💪",1,0
+"Le support a répondu un dimanche soir en dix minutes, service exceptionnel",1,0
+"Changement d'adresse fait en ligne en cinq minutes, enfin une démarche simple",1,0
+"L'application de méditation est top, je dors beaucoup mieux depuis",1,0
+"Examen réussi avec mention, tellement heureux, le travail paie toujours 🎓",1,0
+"Le prof a expliqué en dix minutes ce que je ne comprenais pas depuis un mois, merci !",1,0
+"Stage validé et proposition d'embauche à la clé, trop content",1,0
+"La formation en ligne était passionnante, formateur pédagogue et contenu riche",1,0
+"Premier jour dans la nouvelle boîte, équipe accueillante et locaux superbes",1,0
+"Mémoire rendu et soutenance brillante, quel soulagement, fière de moi",1,0
+"Augmentation obtenue, ma responsable reconnaît enfin le travail accompli, motivée à bloc",1,0
+"L'atelier était super intéressant, je ressors avec plein d'idées",1,0
+"Coucher de soleil magnifique sur la plage ce soir, vacances parfaites 🌅",1,0
+"L'hôtel était sublime, chambre avec vue et petit déjeuner délicieux",1,0
+"Randonnée incroyable aujourd'hui, paysages à couper le souffle 🏔️",1,0
+"Week-end parfait entre amis, rires, soleil et bonne bouffe, que demander de plus",1,0
+"Le musée était passionnant et gratuit le premier dimanche, belle découverte",1,0
+"Enfin le soleil après deux semaines de pluie, ça fait un bien fou ☀️",1,0
+"Le marché de Noël est magnifique cette année, ambiance magique",1,0
+"Mon chat a été adopté par la famille parfaite, le refuge fait un travail formidable",1,0
+"La ville a installé de nouvelles pistes cyclables, trajet quotidien tellement plus agréable 🚴",1,0
+"Voisins adorables qui ont arrosé mes plantes pendant mon absence, merci mille fois",1,0
+"Le coiffeur a fait des merveilles, je me sens comme neuve",1,0
+"Jardin en fleurs, café chaud, dimanche matin parfait",1,0
+"Le médecin a pris le temps de tout expliquer, consultation rassurante et efficace",1,0
+"Rendez-vous obtenu en deux jours et personnel de la clinique adorable",1,0
+"Carte d'identité renouvelée en quinze minutes à la mairie, service ultra efficace",1,0
+"Le kiné est génial, mon dos va beaucoup mieux après trois séances",1,0
+"Vaccin fait sans douleur et équipe souriante, parfait",1,0
+"Le pharmacien m'a conseillé un générique deux fois moins cher, honnête et pro",1,0
+"Dossier de subvention accepté, la mairie a été d'une aide précieuse",1,0
+"Opération réussie et convalescence plus rapide que prévu, merci aux soignants 🙏",1,0
+"Service catastrophique hier soir, une heure d'attente pour un plat froid, plus jamais",0,1
+"La pire pizza de ma vie, pâte crue et ingrédients premier prix, fuyez ce resto",0,1
+"Addition hallucinante pour des portions minuscules, je me suis senti arnaqué",0,1
+"Serveur désagréable du début à la fin, on est partis avant le dessert",0,1
+"Poisson pas frais, j'ai été malade toute la nuit, restaurant à éviter absolument 🤢",0,1
+"Réservation perdue et aucune excuse, accueil lamentable, très déçu",0,1
+"Le brunch était hors de prix et tout était industriel, grosse déception",0,1
+"Cuisine sale visible depuis la salle, ça donne envie de vomir, scandaleux",0,1
+"Plats servis tièdes et café imbuvable, expérience ratée de A à Z",0,1
+"Ils ont refusé de changer un plat immangeable, service client zéro",0,1
+"Téléphone en panne au bout de trois semaines, qualité déplorable, je déconseille",0,1
+"Le casque a un son horrible et grésille en permanence, à fuir",0,1
+"Batterie qui tient une demi journée, autonomie catastrophique, très déçu de cet achat",0,1
+"L'ordinateur chauffe et rame dès qu'on ouvre deux onglets, une honte à ce prix",0,1
+"Écran rayé à la livraison et SAV qui refuse la garantie, scandaleux",0,1
+"L'aspirateur est tombé en panne au deuxième usage, camelote absolue",0,1
+"La montre connectée perd le bluetooth toutes les cinq minutes, inutilisable",0,1
+"Mise à jour désastreuse, le téléphone est devenu une brique, merci pour rien",0,1
+"Finitions cheap, boutons qui craquent, rien à voir avec les photos, déception totale",0,1
+"La tablette rame affreusement, pire achat de l'année",0,1
+"Chargeur qui surchauffe dangereusement, produit à retirer de la vente",0,1
+"Deux réparations en six mois, ce produit est un gouffre, plus jamais cette marque",0,1
+"Aucun réseau depuis trois jours et le service client ne répond pas, opérateur lamentable",0,1
+"La fibre coupe toutes les heures, technicien jamais venu, je résilie",0,1
+"Facturé pour des options jamais souscrites, pratiques scandaleuses, fuyez",0,1
+"Deux heures d'attente au téléphone pour être raccroché au nez, service client honteux",0,1
+"Débit ridicule le soir, impossible de regarder une vidéo, arnaque totale",0,1
+"La box est morte et ils me font payer le remplacement, inadmissible",0,1
+"Résiliation impossible, ils inventent des frais à chaque appel, quel cauchemar",0,1
+"Réseau saturé pendant tout le concert, impossible d'envoyer un message 📵",0,1
+"Train annulé sans prévenir, deux heures d'attente sur le quai, merci la galère",0,1
+"Troisième retard cette semaine, impossible d'arriver à l'heure au travail, ras le bol",0,1
+"Métro bondé et en panne, quarante minutes coincés dans le tunnel, l'enfer",0,1
+"Vol retardé de cinq heures et aucune compensation, compagnie à éviter",0,1
+"Le bus est passé en avance et le suivant n'est jamais venu, je paie un abonnement pour ça",0,1
+"Valise perdue à l'aéroport et service client injoignable, vacances gâchées",0,1
+"Grève surprise, aucun train de remplacement, on se moque des usagers",0,1
+"Climatisation en panne dans le TGV en pleine canicule, voyage insupportable 🥵",0,1
+"Ce film est d'un ennui mortel, je suis parti avant la fin, deux heures de perdues",0,1
+"La saison 3 massacre tout ce qui faisait le charme de la série, quelle déception",0,1
+"Scénario incompréhensible et acteurs pas crédibles, gros navet",0,1
+"La plateforme augmente encore ses prix en supprimant du contenu, honteux",0,1
+"Fin bâclée et incohérente, les scénaristes ont abandonné en cours de route",0,1
+"Le remake est une insulte à l'original, tout est raté",0,1
+"Image qui pixélise et coupures toutes les dix minutes, service de streaming indigne",0,1
+"Deux heures de clichés et de dialogues creux, je veux être remboursé",0,1
+"Ils ont annulé la meilleure série du catalogue, décision incompréhensible et frustrante",0,1
+"Séance gâchée par un son épouvantable, et le cinéma refuse de rembourser",0,1
+"Défaite honteuse, aucune envie sur le terrain, les joueurs devraient s'excuser",0,1
+"L'arbitrage a tué le match, décisions scandaleuses du début à la fin",0,1
+"Encore une blessure à cause d'un tacle criminel non sanctionné, l'arbitre dormait",0,1
+"Le club vend son meilleur joueur pour rien, direction incompétente",0,1
+"Billets hors de prix pour un spectacle affligeant, les supporters méritent mieux",0,1
+"Saison catastrophique, pire classement depuis vingt ans, honte au vestiaire",0,1
+"Le coach s'entête avec une tactique qui ne marche pas, c'est désespérant",0,1
+"Stade à moitié vide et ambiance morte, le foot business a tout détruit",0,1
+"Jeu injouable à la sortie, des bugs partout et serveurs en panne, remboursez",0,1
+"60 euros pour cinq heures de contenu, les joueurs sont pris pour des pigeons",0,1
+"La mise à jour a supprimé ma sauvegarde de 80 heures, je suis furieux 😡",0,1
+"Microtransactions insupportables, le jeu est devenu un magasin, écoeurant",0,1
+"Optimisation désastreuse, ça rame même sur une machine de guerre",0,1
+"Le mode en ligne est infesté de tricheurs et les devs ne font rien",0,1
+"Fin expédiée et promesses non tenues, ce studio a menti pendant deux ans",0,1
+"Manette déconnectée en pleine finale, matériel d'une fiabilité pitoyable",0,1
+"Concert annulé une heure avant, aucun remboursement annoncé, c'est du vol",0,1
+"Le nouvel album est plat et sans âme, quelle régression",0,1
+"Son saturé et voix inaudible, pire concert de ma vie",0,1
+"Festival mal organisé, trois heures de queue pour entrer, plus jamais",0,1
+"L'artiste a fait vingt minutes de show pour un billet à 90 euros, honteux",0,1
+"Playback évident du début à la fin, les fans méritent mieux",0,1
+"Sécurité débordée et bousculades dangereuses, l'organisation doit rendre des comptes",0,1
+"La billetterie a planté et les places sont parties chez les revendeurs, écoeurant",0,1
+"Colis annoncé livré mais jamais reçu, le transporteur ment et le vendeur s'en lave les mains",0,1
+"Produit reçu cassé et SAV qui exige dix photos et trois semaines de délai, lamentable",0,1
+"Deux semaines de retard sans la moindre excuse, service de livraison pitoyable",0,1
+"L'article ne ressemble en rien aux photos, contrefaçon évidente, site à fuir",0,1
+"Le livreur a jeté le colis par dessus le portail, fragile écrit en gros dessus 📦",0,1
+"Remboursement promis depuis un mois, toujours rien, je vais signaler cette boutique",0,1
+"Taille trois fois trop petite et retour payant, boutique malhonnête",0,1
+"Commande annulée sans explication après deux semaines d'attente, inadmissible",0,1
+"Frais de douane surprise jamais mentionnés, facture doublée, arnaque",0,1
+"Service client automatique qui tourne en boucle, impossible de parler à un humain, épuisant",0,1
+"Ma banque a bloqué ma carte en plein voyage sans prévenir, week-end cauchemardesque",0,1
+"Frais bancaires prélevés sans explication et impossible d'avoir un conseiller, honteux",0,1
+"L'appli plante à chaque ouverture depuis la mise à jour, développeurs aux abonnés absents",0,1
+"L'assurance refuse de rembourser avec des excuses absurdes, je change dès demain",0,1
+"Trois mois pour clôturer un simple compte, administration kafkaïenne",0,1
+"Le conseiller m'a vendu un produit inadapté en cachant les frais, pratiques honteuses",0,1
+"Abonnement impossible à résilier en ligne alors que la souscription prend deux clics, méthode déloyale",0,1
+"Données personnelles revendues sans consentement, cette appli est une honte",0,1
+"Examen reporté pour la troisième fois, l'administration de la fac est un chaos total",0,1
+"Le prof lit ses diapos sans rien expliquer, cours d'un ennui abyssal",0,1
+"Stage non payé où on me traite comme un larbin, expérience déprimante",0,1
+"La formation à 2000 euros était une coquille vide, formateurs incompétents, arnaque",0,1
+"Open space bruyant, management toxique, je compte les jours avant de partir",0,1
+"Résultats publiés avec un mois de retard et bourrés d'erreurs, lamentable",0,1
+"Réunion de trois heures qui aurait tenu dans un mail, quelle perte de temps",0,1
+"Promesse d'embauche retirée au dernier moment, direction sans parole",0,1
+"Hôtel insalubre, moisissures dans la salle de bain et odeur d'égout, vacances gâchées",0,1
+"Location qui ne ressemble pas du tout aux photos, on s'est fait avoir, séjour ruiné",0,1
+"Pluie battante toute la semaine de vacances, moral à zéro 🌧️",0,1
+"Plage couverte de déchets, spectacle désolant, honte aux pollueurs",0,1
+"Voisins qui hurlent jusqu'à 4h du matin, encore une nuit blanche, je suis à bout",0,1
+"Travaux devant chez moi depuis six mois, bruit infernal du matin au soir",0,1
+"Le musée le plus cher de la ville pour trois salles à moitié vides, attrape touriste",0,1
+"Ma voiture rayée sur le parking et évidemment personne n'a rien vu, écoeuré",0,1
+"Coiffeur qui a massacré ma coupe, je n'ose plus sortir sans bonnet",0,1
+"Canicule insupportable et pas un souffle d'air, ville invivable cet été 🥵",0,1
+"Le pressing a rétréci mon costume et refuse toute indemnisation, boutique à éviter",0,1
+"File d'attente de deux heures à la préfecture pour un guichet fermé à midi, système absurde",0,1
+"Huit mois d'attente pour un rendez-vous chez le spécialiste, système de santé à bout de souffle",0,1
+"Urgences saturées, six heures d'attente avec un enfant fiévreux, situation indigne",0,1
+"Le site de l'administration plante à chaque étape, impossible de finir le dossier, exaspérant",0,1
+"Médecin expéditif qui n'écoute rien, consultation bâclée en cinq minutes",0,1
+"Erreur sur mon dossier et personne ne veut la corriger, on se renvoie la balle, épuisant",0,1
+"Mutuelle qui augmente de 20 % en remboursant de moins en moins, du grand n'importe quoi",0,1
+"Pharmacie de garde introuvable et numéro d'information injoignable, service public défaillant",0,1
+"Colis de médicaments perdu et aucune solution proposée, situation inacceptable",0,1
+"Le magasin ouvre demain à 9h au centre commercial",0,0
+"La ligne 4 sera fermée ce week-end pour travaux, des bus de remplacement sont prévus",0,0
+"Le nouveau modèle sera présenté à la conférence de mars",0,0
+"Quelqu'un connaît un bon plombier sur Lyon ?",0,0
+"Le match de ce soir est reporté à demain 18h en raison du vent",0,0
+"La mise à jour 2.4 sort mardi selon le site officiel",0,0
+"Il y aura un marché nocturne place de la mairie vendredi",0,0
+"Le film sort en salle le 12 novembre en France",0,0
+"L'opérateur annonce une maintenance du réseau dans la nuit de jeudi à vendredi",0,0
+"Le musée est ouvert du mardi au dimanche de 10h à 18h",0,0
+"Rappel : changement d'heure ce week-end, on avance d'une heure",0,0
+"Le prochain conseil municipal aura lieu lundi à 19h",0,0
+"La billetterie du festival ouvre lundi à midi",0,0
+"Selon la météo il fera 19 degrés avec quelques nuages demain",0,0
+"Le restaurant est fermé pour congés annuels du 1er au 15 août",0,0
+"Une nouvelle boulangerie est en cours d'installation rue de la République",0,0
+"Le train de 8h12 partira voie B aujourd'hui",0,0
+"L'université publie les résultats du semestre vendredi à 14h",0,0
+"Vous utilisez quelle appli pour suivre vos dépenses ?",0,0
+"Le vol AF1234 atterrira à 15h40 selon le tableau d'affichage",0,0
+"La boutique en ligne sera en maintenance dimanche de 6h à 8h",0,0
+"Le livre sort en poche le mois prochain d'après l'éditeur",0,0
+"Combien de temps dure la garantie constructeur sur ce modèle ?",0,0
+"La piscine municipale passe aux horaires d'été à partir de samedi",0,0
+"Le concert affiche complet, une seconde date est à l'étude",0,0
+"Les soldes commencent mercredi et durent quatre semaines",0,0
+"La fibre arrive dans le quartier au premier trimestre selon la mairie",0,0
+"Le club annonce la prolongation du contrat de son milieu de terrain",0,0
+"Il reste des places pour l'atelier cuisine de samedi matin",0,0
+"Le colis est en transit depuis le centre de tri de Roissy",0,0
+"La série compte trois saisons de huit épisodes",0,0
+"Quel forfait mobile vous semble le plus adapté pour un ado ?",0,0
+"La mairie met en place une permanence tous les jeudis après-midi",0,0
+"Le prix du carburant reste stable cette semaine dans la région",0,0
+"Une déviation est mise en place entre la gare et le pont Neuf",0,0
+"L'appli affiche désormais les horaires en temps réel",0,0
+"Le stade accueillera la finale régionale le 30 juin",0,0
+"Des places de parking supplémentaires ouvrent près de la gare lundi",0,0
+"Le café du coin cherche un serveur pour la saison",0,0
+"La bibliothèque prolonge ses horaires pendant la période des examens",0,0
+"Quelqu'un a testé le nouveau resto italien du port ?",0,0
+"La compagnie ajoute une liaison directe vers Porto à partir d'avril",0,0
+"Le jeu pèse 80 Go, prévoyez de la place sur le disque",0,0
+"Réunion des parents d'élèves jeudi à 18h30 en salle polyvalente",0,0
+"Le marché du dimanche est déplacé place des Halles pendant les travaux",0,0
+"La nouvelle carte du restaurant est en ligne sur leur site",0,0
+"L'aéroport recommande d'arriver deux heures avant le décollage",0,0
+"Le tournoi de tennis se jouera sur terre battue cette année",0,0
+"La mise en service du nouveau distributeur de billets est prévue la semaine prochaine",0,0
+"Le documentaire sera rediffusé dimanche à 21h",0,0
+"Vous préférez la version papier ou la liseuse pour lire ?",0,0
+"L'agence est ouverte le samedi matin sur rendez-vous",0,0
+"Le chantier de la ligne de tram entre dans sa deuxième phase",0,0
+"Les inscriptions au semi-marathon ouvrent le 1er septembre",0,0
+"Le fournisseur change de nom mais les contrats restent identiques",0,0
+"La pharmacie de garde ce week-end est celle de l'avenue Foch",0,0
+"Le salon du livre se tiendra au parc des expositions cette année",0,0
+"Les horaires d'hiver entrent en vigueur la semaine prochaine",0,0
+"Le film était magnifique mais la salle était sale et bruyante",1,1
+"Produit excellent mais livraison catastrophique, colis arrivé ouvert",1,1
+"Super hôtel et personnel adorable, dommage que le quartier soit aussi bruyant",1,1
+"Le concert était incroyable mais deux heures de queue pour sortir du parking, épuisant",1,1
+"Plats délicieux mais service tellement lent qu'on a failli partir",1,1
+"J'adore l'interface de l'appli mais elle plante trop souvent, frustrant",1,1
+"Trop bien ce nouveau kebab, je recommande les yeux fermés",1,0
+"Ce restaurant est excellent, plats parfaits et service rapide",1,0
+"Génial ce petit café, ambiance super agréable, j'adore",1,0
+"Très satisfait de ma commande, qualité au rendez-vous, merci",1,0
+"Super expérience, personnel adorable, je reviendrai c'est certain",1,0
+"Excellente soirée, tout était parfait du début à la fin",1,0
+"J'adore cette appli, simple, rapide et efficace",1,0
+"Produit de très bonne qualité, je suis vraiment content de mon achat",1,0
+"Service impeccable et prix corrects, je recommande vivement",1,0
+"Quelle bonne surprise ce film, génial du début à la fin",1,0
+"Top ce nouveau forfait, débit excellent et prix mini",1,0
+"Bravo à l'équipe, match incroyable, on a vibré tout du long",1,0
+"Magnifique concert hier soir, merci pour ce moment parfait",1,0
+"Livraison ultra rapide et produit conforme, parfait comme toujours",1,0
+"Très bon rapport qualité prix, achat validé, je recommande",1,0
+"Cette série est géniale, j'adore chaque épisode",1,0
+"Hôtel superbe, accueil chaleureux, séjour parfait, merci",1,0
+"Le nouveau menu est excellent, on s'est régalés, bravo au chef",1,0
+"Appli super pratique, interface claire, rien à redire",1,0
+"Très content du SAV, réponse rapide et efficace, merci beaucoup",1,0
+"Week-end génial, soleil, amis et bonne humeur, parfait",1,0
+"Je recommande ce vendeur, sérieux, rapide et produit nickel",1,0
+"Excellente formation, formateur génial, contenu top",1,0
+"Ce jeu est incroyable, gameplay parfait, j'adore",1,0
+"Superbe exposition, magnifique du début à la fin, courez-y",1,0
+"Très bonne mutuelle, remboursement rapide et service efficace",1,0
+"Le coiffeur est génial, coupe parfaite, très contente",1,0
+"Merci pour ce service excellent, équipe au top comme toujours",1,0
+"Nouveau resto validé, cuisine excellente et cadre magnifique",1,0
+"Trajet parfait, train à l'heure et personnel agréable, merci",1,0
+"Ce livre est une merveille, je le recommande à tout le monde",1,0
+"Achat parfait, produit solide et efficace, très satisfait",1,0
+"Concert incroyable, son parfait, merci pour cette soirée géniale",1,0
+"L'équipe a été géniale, victoire méritée, bravo à tous",1,0
+"Super boulangerie, pain excellent et accueil adorable",1,0
+"Appli de sport top, séances efficaces, je suis très content",1,0
+"Excellent film, acteurs parfaits, je recommande vivement",1,0
+"Très bon opérateur, réseau nickel partout, je recommande",1,0
+"Séjour magnifique, plage superbe et hôtel parfait, merci",1,0
+"Le support client est efficace et adorable, problème réglé, merci",1,0
+"Génial le nouveau parc, les enfants ont adoré, journée parfaite",1,0
+"Commande reçue en avance, emballage parfait, vendeur au top",1,0
+"Cours passionnant, prof génial, j'ai adoré ce semestre",1,0
+"Pizza excellente et livraison rapide, je recommande ce resto",1,0
+"Très beau spectacle, mise en scène magnifique, bravo",1,0
+"Le garagiste a été honnête et rapide, service excellent, merci",1,0
+"Nouvelle voiture géniale, confort parfait, très satisfait",1,0
+"Ce dentiste est adorable et efficace, je recommande",1,0
+"Marché du dimanche au top, produits frais et vendeurs adorables",1,0
+"Excellente application bancaire, virements rapides, top",1,0
+"La randonnée était magnifique, guide génial, merci pour tout",1,0
+"Très bon vin, découverte excellente, je recommande ce domaine",1,0
+"Service de covoiturage parfait, conducteur adorable, merci",1,0
+"Le musée est superbe, expo passionnante, allez-y vite",1,0
+"Salle de sport top, machines neuves et coachs géniaux",1,0
+"Mon nouveau vélo est parfait, léger et rapide, très content",1,0
+"Boutique adorable, vendeuse de très bon conseil, merci",1,0
+"Le camping était génial, emplacement parfait, on reviendra",1,0
+"Très bonne pièce de théâtre, acteurs excellents, bravo",1,0
+"Réparation rapide et prix honnête, je recommande ce réparateur",1,0
+"Petit déjeuner excellent, viennoiseries parfaites, top adresse",1,0
+"L'aquarium est magnifique, les enfants ont adoré, super sortie",1,0
+"Wifi excellent dans tout l'hôtel, séjour parfait pour télétravailler",1,0
+"Glace délicieuse, parfums originaux, je recommande ce glacier",1,0
+"Très bonne banque en ligne, frais réduits et appli top",1,0
+"Le plombier est venu vite et a été efficace, merci beaucoup",1,0
+"Podcast génial, épisodes passionnants, je recommande",1,0
+"Nouvelle mise à jour excellente, tout marche parfaitement",1,0
+"Le fleuriste a fait un bouquet magnifique, ma mère a adoré",1,0
+"Bus à l'heure et chauffeur adorable, trajet agréable, merci",1,0
+"Sushis excellents et service rapide, adresse validée",1,0
+"Très bon ostéopathe, efficace et à l'écoute, je recommande",1,0
+"La crèche est géniale, équipe adorable, on est très contents",1,0
+"Achat immobilier bouclé, agence efficace et honnête, merci",1,0
+"Excellente imprimante, rapide et fiable, très satisfait",1,0
+"Le traiteur était parfait, invités ravis, merci mille fois",1,0
+"Superbe plage, eau claire et sable propre, vacances parfaites",1,0
+"Vétérinaire adorable et efficace, mon chien va mieux, merci",1,0
+"Ce fromager est excellent, produits parfaits, je recommande",1,0
+"Escape game génial, énigmes parfaites, on a adoré",1,0
+"Très bon électricien, travail propre et rapide, merci",1,0
+"La box internet marche parfaitement, installation rapide, top",1,0
+"Croisière magnifique, équipage adorable, souvenirs parfaits",1,0
+"Nouveau smartphone excellent, photos magnifiques, très content",1,0
+"Le pressing a sauvé ma robe, service excellent, merci",1,0
+"Cours de yoga génial, prof adorable, je me sens parfaitement bien",1,0
+"Brasserie excellente, bière locale top, je recommande",1,0
+"Déménageurs efficaces et soigneux, service parfait, merci",1,0
+"L'opticien a été de très bon conseil, lunettes parfaites",1,0
+"Site de réservation efficace, confirmation rapide, parfait",1,0
+"Le zoo est magnifique, animaux bien traités, super journée",1,0
+"Très bonne auto-école, moniteur génial, permis du premier coup",1,0
+"Chocolatier excellent, ballotins parfaits, mes invités ont adoré",1,0
+"Le taxi était à l'heure et adorable, course parfaite, merci",1,0
+"Assurance efficace, sinistre remboursé vite, très satisfait",1,0
+"Aire de jeux neuve et superbe, les petits ont adoré",1,0
+"Excellent barbier, coupe et barbe parfaites, je recommande",1,0
+"La cave à vin du quartier est top, conseils excellents",1,0
+"Serrurier honnête et rapide, prix correct, merci beaucoup",1,0
+"Ce food truck est génial, burgers excellents, foncez",1,0
+"Ce restaurant est nul, service lent et plats froids, à éviter",0,1
+"Très déçu de cet achat, produit cassé au bout de deux jours",0,1
+"Horrible expérience, personnel désagréable, je déconseille",0,1
+"Encore en retard ce train, c'est vraiment n'importe quoi",0,1
+"Appli nulle, ça plante sans arrêt, je désinstalle",0,1
+"Arnaque totale, rien à voir avec la description, fuyez",0,1
+"Service client injoignable, c'est une honte, je résilie",0,1
+"Film nul et ennuyeux, quelle perte de temps",0,1
+"Livraison catastrophique, colis perdu et aucune excuse",0,1
+"Qualité médiocre, je déconseille fortement cette marque",0,1
+"Hôtel sale et bruyant, séjour horrible, à fuir",0,1
+"Match catastrophique, équipe nulle, quelle honte",0,1
+"Le pire opérateur, réseau pourri et factures abusives",0,1
+"Déception totale, ce jeu est nul et bourré de bugs",0,1
+"Restaurant hors de prix pour une cuisine médiocre, déçu",0,1
+"SAV lamentable, aucune réponse depuis trois semaines, honteux",0,1
+"Coupe de cheveux ratée, je suis furieuse, plus jamais",0,1
+"Produit défectueux et retour payant, c'est inadmissible",0,1
+"Concert annulé sans remboursement, c'est du vol, scandaleux",0,1
+"Ce prof est nul, cours ennuyeux et mal préparés",0,1
+"Métro en panne encore une fois, ras le bol de cette ligne",0,1
+"La mise à jour a tout cassé, appli inutilisable, nul",0,1
+"Serveur odieux et addition salée, expérience horrible",0,1
+"Vol retardé et bagage perdu, compagnie lamentable, à éviter",0,1
+"Site de vente malhonnête, jamais remboursé, fuyez",0,1
+"Chambre minuscule et sale, photos mensongères, très déçu",0,1
+"Le nouveau menu est mauvais et les portions ridicules, déçu",0,1
+"Banque nulle, frais cachés partout, je change",0,1
+"Série décevante, scénario nul, j'abandonne",0,1
+"Garagiste malhonnête, facture doublée sans prévenir, scandaleux",0,1
+"Deux heures d'attente aux urgences pour rien, lamentable",0,1
+"Ce téléphone est une catastrophe, il rame et chauffe, déçu",0,1
+"Boutique à éviter, vendeurs désagréables et prix abusifs",0,1
+"La fibre coupe tout le temps, service technique nul, je résilie",0,1
+"Pizza immonde et livrée froide, plus jamais chez eux",0,1
+"Formation décevante, contenu vide, argent gaspillé",0,1
+"L'arbitre a été lamentable, match gâché, honteux",0,1
+"Casque de mauvaise qualité, son horrible, à éviter",0,1
+"Administration kafkaïenne, dossier perdu deux fois, épuisant",0,1
+"Le camping était sale et mal entretenu, vacances gâchées",0,1
+"Chauffeur désagréable et course hors de prix, nul",0,1
+"Jeu en ligne saturé de tricheurs, expérience horrible",0,1
+"Coach incompétent, séances nulles, je résilie mon abonnement",0,1
+"Colis arrivé cassé et SAV muet, boutique à fuir",0,1
+"Ce médecin est expéditif et froid, consultation décevante",0,1
+"La piscine est sale et l'eau froide, très déçu",0,1
+"Spectacle ennuyeux et hors de prix, soirée gâchée",0,1
+"Opérateur malhonnête, options facturées sans accord, scandale",0,1
+"Le plombier n'est jamais venu, rendez-vous perdu, lamentable",0,1
+"Glaces industrielles à des prix délirants, arnaque touristique",0,1
+"Bus toujours en retard, service public défaillant, ras le bol",0,1
+"Vendeur menteur, produit d'occasion vendu comme neuf, honteux",0,1
+"La cantine est immonde, mes enfants ne mangent plus rien",0,1
+"Wifi de l'hôtel inexistant, impossible de travailler, nul",0,1
+"Auto-école désorganisée, moniteurs absents, argent perdu",0,1
+"Ce livre est ennuyeux et mal écrit, grosse déception",0,1
+"Mutuelle qui rembourse rien, cotisations en hausse, arnaque",0,1
+"Le taxi a pris le chemin le plus long, course doublée, malhonnête",0,1
+"Pressing qui a taché ma veste, aucune indemnisation, nul",0,1
+"Réseau mobile inexistant en ville, opérateur nul, je change",0,1
+"Vétérinaire hors de prix et brutal, je déconseille",0,1
+"L'ascenseur est en panne depuis un mois, syndic lamentable",0,1
+"Ce fast food est immonde, frites molles et burger froid",0,1
+"Déménageurs qui ont tout cassé, catastrophe totale, fuyez",0,1
+"Le site plante à chaque paiement, expérience horrible",0,1
+"Barbier prétentieux et coupe ratée, très déçu",0,1
+"Croisière décevante, cabines vétustes et repas médiocres",0,1
+"L'imprimante est morte en une semaine, camelote, remboursez",0,1
+"Salle de sport bondée et machines cassées, abonnement inutile",0,1
+"Escape game décevant, énigmes nulles, argent gaspillé",0,1
+"Le traiteur a livré en retard des plats froids, mariage gâché",0,1
+"Opticien qui a raté mes verres deux fois, incompétent",0,1
+"Podcast devenu nul, publicités toutes les cinq minutes, j'arrête",0,1
+"Le fleuriste a livré des fleurs fanées, honteux, à éviter",0,1
+"Aire d'autoroute sale et hors de prix, lamentable",0,1
+"Chocolats médiocres et emballage abîmé, cadeau raté, déçu",0,1
+"Assurance qui refuse tout remboursement, malhonnête, je pars",0,1
+"Le zoo est vétuste et les animaux ont l'air malheureux, triste",0,1
+"Boulangerie décevante, pain industriel et accueil froid",0,1
+"Serrurier arnaqueur, 400 euros pour une porte claquée, honteux",0,1
+"La brasserie a une carte réduite et des prix délirants, déçu",0,1
+"Cours de yoga annulés sans prévenir, studio désorganisé, nul",0,1
+"Food truck décevant, attente interminable pour un burger froid",0,1
+"La cave à vin a doublé ses prix, je ne reviendrai pas",0,1
+"Électricien qui a bâclé le travail, tout est à refaire, furieux",0,1
+"Ce dentiste fait mal et facture cher, je déconseille",0,1
+"Box internet en panne chaque semaine, hotline injoignable, nul",0,1
+"La crèche manque de personnel, enfants livrés à eux-mêmes, inquiétant",0,1
+"Agence immobilière menteuse, visites fantômes, fuyez",0,1
+"Marché envahi de revendeurs, produits ni frais ni locaux, déçu",0,1
+"Le guide était en retard et pressé, randonnée gâchée",0,1
+"Vin bouchonné et service hautain, dégustation ratée",0,1
+"Covoiturage annulé à la dernière minute, conducteur pas fiable",0,1
+"Musée hors de prix pour deux salles, grosse déception",0,1
+"Le vélo neuf a déraillé au bout d'une semaine, qualité nulle",0,1
+"Boutique en ligne qui annule les commandes sans motif, nul",0,1
+"Théâtre glacial et acteurs inaudibles, soirée décevante",0,1
+"Le kebab m'a rendu malade, hygiène douteuse, à fuir",0,1
+"Aquarium minuscule et bassins sales, sortie décevante",0,1
+"Taxi introuvable et central injoignable, service nul",0,1
+"La boulangerie ferme à 19h30 en semaine",0,0
+"Le prochain match aura lieu samedi à 17h au stade municipal",0,0
+"Quelqu'un connaît les horaires de la déchetterie ?",0,0
+"La nouvelle saison sort le 3 octobre sur la plateforme",0,0
+"Le cabinet médical déménage au 12 rue des Lilas en septembre",0,0
+"Travaux sur la ligne B, prévoir dix minutes de plus",0,0
+"Le forfait passe à 60 Go à partir du mois prochain",0,0
+"Réunion de copropriété jeudi à 18h dans le hall",0,0
+"Le nouveau modèle existe en trois coloris",0,0
+"Est-ce que le parking de la gare est payant le dimanche ?",0,0
+"L'exposition dure jusqu'au 15 janvier",0,0
+"Le marché aux fleurs revient place Carnot dimanche",0,0
+"La piscine ferme deux semaines pour la vidange annuelle",0,0
+"Les résultats du bac sont publiés vendredi à 10h",0,0
+"Le restaurant propose désormais une carte végétarienne",0,0
+"La ligne de bus 7 change d'itinéraire lundi prochain",0,0
+"Quel est le délai de livraison pour la Corse ?",0,0
+"Le festival annonce sa programmation mardi",0,0
+"La mairie ouvre un guichet unique pour les associations",0,0
+"Le film dure deux heures et quart",0,0
+"Vous connaissez une bonne appli pour apprendre l'espagnol ?",0,0
+"Le magasin fait l'inventaire dimanche, ouverture à 14h",0,0
+"Les maillots de la saison prochaine seront dévoilés en juin",0,0
+"La bibliothèque organise une vente de livres samedi",0,0
+"Le train de nuit pour Nice reprend du service en décembre",0,0
+"L'appli demande une mise à jour pour continuer",0,0
+"Le salon de coiffure prend désormais les rendez-vous en ligne",0,0
+"Combien coûte l'entrée du zoo pour les enfants ?",0,0
+"Le chantier du gymnase doit se terminer au printemps",0,0
+"La boutique propose le retrait en magasin sous deux heures",0,0
+"Très bon film mais séance gâchée par des bavardages incessants",1,1
+"Personnel adorable mais chambre vraiment vétuste, avis partagé",1,1
+"Le jeu est magnifique mais les serveurs plantent sans arrêt, dommage",1,1
+"Livraison rapide mais emballage abîmé, produit heureusement intact",1,1
