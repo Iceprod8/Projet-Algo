@@ -1,0 +1,10 @@
+# Réentraînement automatique du modèle de sentiment : tous les lundis à 03h00.
+#
+# Installation :
+#   chmod +x scripts/retrain.sh
+#   crontab -e
+# puis coller la ligne ci-dessous en adaptant le chemin du projet.
+#
+# La sortie de chaque passage est ajoutée à logs/retrain.log.
+
+0 3 * * 1 /chemin/vers/sentiment-api/scripts/retrain.sh
